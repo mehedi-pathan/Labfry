@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+
+  /* Labfry Brand Colors */
+  --color-primary: #c53030; /* Red from designs */
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #f7fafc;
+  --color-secondary-foreground: #2d3748;
+
+  /* Neutral Colors */
+  --color-background: #ffffff;
+  --color-foreground: #1a202c;
+  --color-muted: #f7fafc;
+  --color-muted-foreground: #718096;
+  --color-border: #e2e8f0;
+  --color-input: #ffffff;
+  --color-ring: #c53030;
+
+  /* Success/Error States */
+  --color-success: #38a169;
+  --color-success-foreground: #ffffff;
+  --color-destructive: #e53e3e;
+  --color-destructive-foreground: #ffffff;
+
+  /* Card & Popover */
+  --color-card: #ffffff;
+  --color-card-foreground: #1a202c;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #1a202c;
+
+  /* Radius */
+  --radius: 0.5rem;
+}
+
+/* Global Styles */
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--muted));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground));
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary));
+}
+
